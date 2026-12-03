@@ -6,11 +6,12 @@ VALUES (1, 'YOU SMILE', 'Rabat, Maroc', '0500000000', 'contact@yousmile.test');
 INSERT INTO role (code, libelle) VALUES
 ('ADMIN','Administrateur'),('MEDECIN','Médecin'),('SECRETAIRE','Secrétaire');
 
--- Hash fictifs : remplacés par de vrais hash dans T03
+-- Comptes de démonstration (données fictives). Mots de passe hachés (PBKDF2) :
+-- aucun mot de passe en clair dans le dépôt.
 INSERT INTO utilisateur (login, password_hash, nom, prenom, specialite) VALUES
-('admin','A_REMPLACER_PAR_HASH','Admin','Fictif',NULL),
-('dr.doe','A_REMPLACER_PAR_HASH','Doe','John','Chirurgien dentiste'),
-('secretaire1','A_REMPLACER_PAR_HASH','Alami','Sara',NULL);
+('admin','PBKDF2WithHmacSHA256$210000$j+fSjexJU/R0Bnwr4ZD0BA==$IGAdBeYZeyPYz18Q+A7CsjCTiR6zW4MjAnYX7Lhg4IE=','Admin','Fictif',NULL),
+('dr.doe','PBKDF2WithHmacSHA256$210000$QDTqt2dGlstfRsDaZq9AqA==$J1Fm0tHPDrvEEPN0Iv2GrZklKR+Lv1LO1sL+bSIxoW0=','Doe','John','Chirurgien dentiste'),
+('secretaire1','PBKDF2WithHmacSHA256$210000$aVNXhgq5Y3m0Cm5Q3hlbbA==$akQEEdmMoph/L8oEqMI98jDCjH5CUcHwfJjU7SNFj6U=','Alami','Sara',NULL);
 
 INSERT INTO utilisateur_role VALUES (1,'ADMIN'),(2,'MEDECIN'),(3,'SECRETAIRE');
 
