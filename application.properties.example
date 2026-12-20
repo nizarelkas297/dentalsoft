@@ -1,0 +1,7 @@
+# Démonstration éphémère. Pour MySQL, remplacer les trois lignes.
+dataSource.url=demo
+demo.samples=true
+dataSource.user=
+dataSource.pass=
+# Exemple d'URL MySQL
+# dataSource.url=jdbc:mysql://127.0.0.1:3306/dentalsoft_equipe4?serverTimezone=Africa/Casablanca
