@@ -1,0 +1,6 @@
+Mehdi EL MOUDDEN • M3 • Consultations et documents médicaux
+
+Ouvre Guide_M3.pdf après extraction du ZIP.
+Pour essayer : Demo/Demarrer.cmd.
+Utilise uniquement le contenu de A_COPIER pour ta branche. Lis les pages 3 et 4 avant la copie.
+https://github.com/nizarelkas297/dentalsoft/compare/br-test...feature/m3-soins?expand=1

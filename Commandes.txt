@@ -1,0 +1,31 @@
+PowerShell • Copier une commande à la fois après lecture du guide.
+Ne pas exécuter ce fichier en bloc.
+
+1. Nouveau clone uniquement
+git clone https://github.com/nizarelkas297/dentalsoft.git dentalsoft-m3
+cd dentalsoft-m3
+git fetch origin
+git branch -r
+
+2. Branche
+git switch --no-track -c feature/m3-soins origin/br-test
+git branch --show-current
+
+3. Après vérification des fichiers (page 4)
+git status --short
+mvn clean package
+java -jar target/DentalSoft.jar
+
+4. Après relecture, uniquement si changements réels
+git add -- docs/M3.md
+git add -- src/main/java/ma/dentalsoft/clinic/Soins.java
+git add -- src/test/java/ma/dentalsoft/clinic/SoinsTest.java
+git diff --cached --stat
+git diff --cached
+
+5. Adapter le message avant de valider
+git commit -m "M3 - Consultations et documents médicaux"
+git push -u origin feature/m3-soins
+
+6. GitHub
+https://github.com/nizarelkas297/dentalsoft/compare/br-test...feature/m3-soins?expand=1
